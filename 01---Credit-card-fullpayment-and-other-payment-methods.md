@@ -26,4 +26,5 @@
 2. Select your environment (sandbox or production).
 3. Go to **settings - configuration**
 
-    - Insert `http://[your web]/snap/payment/notification` as your Payment Notification URL
+    - Insert `http://[your web]/snap/payment/notification` as your Payment Notification URL.
+    - Insert `http://[your web]/snap/payment/response` as your Finish, Pending and Error URL.
