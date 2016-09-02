@@ -11,7 +11,7 @@
 1. Download and extract the plugin from this repository.
 2. Locate the root Magento directory of your shop via FTP connection
 3. Copy the `app`, `lib` and `skin` folders into magento root folder
-4. In your Magento admin area, Go to **System - Configuration menu
+4. In your Magento admin area, Go to **System - Configuration** menu
 5. In **Sales-Payment Methods** option, fill the configuration fields.
 
     - Fill **Title** with text button that you want to display to customer
