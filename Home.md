@@ -11,7 +11,7 @@ SNAP-magento is a plugin created for a faster merchant integration process with 
 ## Payment methods featured
 
 1. [Credit card fullpayment and other payment methods](https://github.com/veritrans/SNAP-Magento/wiki/01---Credit-card-fullpayment-and-other-payment-methods)
-2. Credit card online and offline installment
+2. [Credit card online and offline installment](https://github.com/veritrans/SNAP-Magento/wiki/02-Credit-card-online-and-offline-installment)
 3. Credit card BIN and Bank Transfer promo payment
 
 ## Get Help
