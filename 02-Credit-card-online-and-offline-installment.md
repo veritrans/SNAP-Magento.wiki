@@ -7,14 +7,16 @@ For WooCommerce installment feature, Veritrans provide **All Products Installmen
 ## Online Installment Configuration
 
 1. Go to **System - Configuration - Sales - Payment Methods** menu
-2. Enable feature and fill all necessary information.
+2. On Sales - Payment Methods section, please find **Midtrans Installment** tab.
+3. Enable feature and fill all necessary information.
 
 ![snap-woo2](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-mag2.png)
 
 ## Offline Installment Configuration
 
-1. Go to **System - Configuration - Sales - Payment Methods** menu
-2. Enable feature and fill all necessary information.
+1. Go to **System - Configuration - Sales - Payment Methods** menu.
+2. On Sales - Payment Methods section, please find **Midtrans Offline Installment** tab.
+3. Enable feature and fill all necessary information.
 
 ![snap-mag3](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-mag3.png)
 
