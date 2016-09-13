@@ -12,3 +12,19 @@
 
 ##### What is CC BIN Number?
 CC BIN Number is The first 6 digits of a credit card number, These identify the institution that issued the card to the card holder.
+
+## Create Promotions
+
+1. On header menu, please choose **promotions - Shopping Cart Price Rules**
+2. Add New Rules. 
+3. Fill all the information in **Rule Information** section.
+
+     ![snap-mag5](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-mag5.png)
+
+4. Set the conditions on **Conditions** section.
+
+    ![snap-mag6](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-mag6.png)
+
+5. Set discount price on **Actions** section.
+
+    ![snap-mag7](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-mag7.png)
