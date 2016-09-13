@@ -8,7 +8,7 @@
 2. On Sales - Payment Methods section, please find **Midtrans Bin Filter** tab.
 3. Enable feature and fill all necessary information.
 
-![snap-mag4](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-mag4.png)
+    ![snap-mag4](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-mag4.png)
 
 ##### What is CC BIN Number?
 CC BIN Number is The first 6 digits of a credit card number, These identify the institution that issued the card to the card holder.
