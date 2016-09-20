@@ -10,7 +10,7 @@ For Magento installment feature, Veritrans provide **All Products Installment**
 2. On Sales - Payment Methods section, please find **Midtrans Installment** tab.
 3. Enable feature and fill all necessary information.
 
-![snap-woo2](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-mag2.png)
+   ![snap-woo2](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-mag2.png)
 
 ## Offline Installment Configuration
 
@@ -18,7 +18,7 @@ For Magento installment feature, Veritrans provide **All Products Installment**
 2. On Sales - Payment Methods section, please find **Midtrans Offline Installment** tab.
 3. Enable feature and fill all necessary information.
 
-![snap-mag3](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-mag3.png)
+   ![snap-mag3](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-mag3.png)
 
 ##### What is CC BIN Number?
 CC BIN Number is The first 6 digits of a credit card number, These identify the institution that issued the card to the card holder.
